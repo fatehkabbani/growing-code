@@ -3,9 +3,9 @@ def ft_count_harvest_recursive():
 
     def count_days(day):
         if day > days:
-            print("Harvest Time!")
+            print("Harvest time!")
             return
         else:
-            print(f"day {day}")
+            print(f"Day {day}")
             count_days(day + 1)
     count_days(1)
